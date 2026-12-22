@@ -1,7 +1,3 @@
-javascript
-// ============================================================================
-// AQUACONTROL PRO (v3.12) – ECHTZEIT-WEBSOCKET & RELAY WORKER (0,00 EUR)
-// ============================================================================
 export class AquaBridge {
   constructor(state, env) {
     this.state = state;
