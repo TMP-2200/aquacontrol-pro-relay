@@ -1,0 +1,24 @@
+jsonc
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aquacontrol-pro-relay",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "AQUA_BRIDGE",
+        "class_name": "AquaBridge"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["AquaBridge"]
+    }
+  ],
+  "vars": {
+    "AUTH_TOKEN": "BITTE-HIER-GEHEIMWORT-EINGEBEN"
+  }
+}
