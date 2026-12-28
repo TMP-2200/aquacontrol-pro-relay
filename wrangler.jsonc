@@ -4,20 +4,10 @@
   "main": "worker.js",
   "compatibility_date": "2026-01-01",
   "durable_objects": {
-    "bindings": [
-      {
-        "name": "AQUA_BRIDGE",
-        "class_name": "AquaBridge"
-      }
-    ]
+    "bindings": [{ "name": "AQUA_BRIDGE", "class_name": "AquaBridge" }]
   },
-  "migrations": [
-    {
-      "tag": "v1",
-      "new_sqlite_classes": ["AquaBridge"]
-    }
-  ],
-  "vars": {
-    "AUTH_TOKEN": "174c9a4593c22184bc4a0f3a"
-  }
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["AquaBridge"] }],
+  "observability": { "enabled": true }
+  // KEINE Geheimnisse hier eintragen!
+  // AUTH_TOKEN, NTFY_TOPIC und NTFY_TOKEN werden als Secrets angelegt (siehe README).
 }
