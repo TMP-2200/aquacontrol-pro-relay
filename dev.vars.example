@@ -1,2 +1,2 @@
 # Langes Zufallswort, mindestens 32 Zeichen (z. B. openssl rand -hex 32)
-AUTH_TOKEN=
+AUTH_TOKEN=49f208f52aaebc406046b40c563b041e803575ffb6f421864e5f5d17ea6e7142
